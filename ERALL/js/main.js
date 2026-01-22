@@ -439,7 +439,7 @@ function sendOrderToWhatsApp(totalAmount) {
         return;
     }
     
-    const whatsappNumber = "+355694707750"; // Numri real duhet të vendoset këtu
+    const whatsappNumber = "+35512345678"; // Numri real duhet të vendoset këtu
     const message = createWhatsAppOrder(cart, totalAmount);
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
     
@@ -574,4 +574,5 @@ document.addEventListener('DOMContentLoaded', function() {
             closeOrderConfirmation();
         }
     });
+
 });
